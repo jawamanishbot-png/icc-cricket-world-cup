@@ -1,0 +1,81 @@
+.standings-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.standings-tab {
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+  min-height: 44px;
+}
+
+.standings-tab.active {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.standings-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+  font-size: 0.9rem;
+}
+
+.standings-table th {
+  background: var(--bg-surface);
+  padding: 0.85rem 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  position: sticky;
+  top: 0;
+}
+
+.standings-table th.th-team { text-align: left; }
+
+.standings-table td {
+  padding: 0.85rem 0.75rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.standings-table tr:nth-child(even) td {
+  background: var(--bg-surface-alt);
+}
+
+.standings-table tr.qualified td {
+  background: var(--green-dim);
+}
+
+.td-team {
+  text-align: left !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.td-flag { font-size: 1.25rem; }
+
+.td-pts { font-weight: 800; color: var(--accent); }
+
+.nrr-pos { color: var(--green); }
+.nrr-neg { color: var(--red); }
